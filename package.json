@@ -54,7 +54,7 @@
   },
   "devDependencies": {
     "@types/bun": "latest",
-    "knip": "6.51.1",
+    "knip": "6.52.0",
     "oxfmt": "0.81.0",
     "oxlint": "1.96.0",
     "typescript": "7.0.2",

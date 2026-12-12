@@ -62,7 +62,9 @@ If the sync PR has conflicts, resolve them manually before merging.
 
 ## Release Checklist
 
-When bumping a version, open a PR from `develop` → `main` with:
+For a regular release, land the items below on `develop` with a preparation PR
+(`chore/release-X.Y.Z` → `develop`, titled `chore: release vX.Y.Z`), then open
+the release PR from `develop` → `main`, which carries those items to `main`:
 
 1. Update `version` in `package.json`
 2. Add a `## vX.Y.Z (YYYY-MM-DD)` section to `CHANGELOG.md`
@@ -80,7 +82,7 @@ After merging into `main`, `release.yml` automatically:
 
 ## Pull Requests
 
-- Feature PRs target `develop`, release/hotfix PRs target `main`
+- Feature PRs and release preparation PRs target `develop`; release and hotfix PRs target `main`
 - Follow [Conventional Commits](https://www.conventionalcommits.org/) (`feat:`, `fix:`, `docs:`, `ci:`, `chore:`)
 - `bun run ci` must pass
 - Keep the CI job names (`audit`, `lint`, `typecheck`, `test`, `knip`) unchanged: they are required status checks managed in coo-quack/iac

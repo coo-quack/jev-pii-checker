@@ -1,5 +1,14 @@
 # Changelog
 
+## v0.3.5 (2026-12-29)
+
+Maintenance release with no functional changes.
+
+- Build the release with Node.js 26.15.1 (#104, #115, #123)
+- Update development dependencies (#95, #96, #98, #99, #100, #101, #103, #106, #107, #108, #109, #111, #112, #113, #114, #118, #119, #120, #122, #125, #126, #127, #128, #130) and run lock file maintenance (#97, #102, #110, #117)
+- Update actions/create-github-app-token to v3.5.0 (#92, #124), actions/setup-node to v7.2.0 (#105) and actions/upload-pages-artifact to v5.0.1 (#121)
+- Describe the release preparation PR in the release checklist (#116)
+
 ## v0.3.4 (2026-11-20)
 
 - Update @typesafe-ai/sdk to v0.7.0 (#61)

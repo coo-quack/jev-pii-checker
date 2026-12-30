@@ -63,5 +63,6 @@
   },
   "engines": {
     "node": ">=20"
-  }
+  },
+  "packageManager": "bun@1.5.0"
 }

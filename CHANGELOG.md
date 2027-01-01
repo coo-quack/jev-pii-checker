@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.3.6 (2027-01-01)
+
+Maintenance release with no functional changes.
+
+- Pin Bun to 1.5.0 through `packageManager` in package.json (#133)
+
 ## v0.3.5 (2026-12-29)
 
 Maintenance release with no functional changes.

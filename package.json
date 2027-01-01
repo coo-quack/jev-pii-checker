@@ -1,6 +1,6 @@
 {
   "name": "@coo-quack/jev-pii-checker",
-  "version": "0.3.5",
+  "version": "0.3.6",
   "description": "CLI for scanning text and files for PII using TypeSafe's Jev model.",
   "keywords": [
     "bun",
@@ -63,5 +63,6 @@
   },
   "engines": {
     "node": ">=20"
-  }
+  },
+  "packageManager": "bun@1.5.0"
 }
